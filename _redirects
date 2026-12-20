@@ -1,3 +1,6 @@
+/areas/baylor  /areas/university  301
+/areas/baylor/  /areas/university  301
+/areas/baylor.html  /areas/university  301
 # Cloudflare Pages _redirects
 # Strip .html extensions — canonical URLs have no extension
 /about.html  /about  301
@@ -35,7 +38,6 @@
 /services/rodent-bait-station-installation.html  /services/rodent-bait-station-installation  301
 # Area pages
 /areas/downtown.html  /areas/downtown  301
-/areas/baylor.html  /areas/baylor  301
 /areas/woodway.html  /areas/woodway  301
 /areas/austin-avenue.html  /areas/austin-avenue  301
 /areas/sanger-heights.html  /areas/sanger-heights  301
